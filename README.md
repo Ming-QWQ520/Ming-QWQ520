@@ -1,9 +1,6 @@
 ## Who an I
 你可以叫我明/Ming，一个普通的中职生
 
-
-<br>
-
 ## Languages and Tools
 
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0;">
