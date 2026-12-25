@@ -22,7 +22,7 @@
   
 </div>
 
-## 联系我
+## Contact me
 <a href="mailto:ming_qwq@qq.com"><img src="https://img.shields.io/badge/Email-ming__qwq%40qq.com-blue?style=flat-square&logo=QQ" alt="QQEmail" /></a>
 
 <div align="center">
