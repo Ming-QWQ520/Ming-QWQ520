@@ -1,4 +1,4 @@
-## Who an I
+## Who am I
 你可以叫我明/Ming，一个普通的中职生
 
 ## Languages and Tools
